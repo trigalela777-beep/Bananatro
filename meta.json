@@ -1,0 +1,12 @@
+{
+  "title": "Bananatro",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": ["Content", "Joker"],
+  "author": "thiagolela7",
+  "repo": "https://github.com/thiagolela7/Bananatro",
+  "downloadURL": "https://github.com/thiagolela7/Bananatro/releases/latest/download/Bananatro.zip",
+  "folderName": "BANANAJOKER",
+  "version": "1.0.0",
+  "automatic-version-check": true
+}

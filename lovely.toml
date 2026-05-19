@@ -1,0 +1,11 @@
+[manifest]
+version = "1.0.0"
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "globals.lua"
+pattern = "\"resources/textures/\"..G.SETTINGS.language..\"/balatro.png\""
+position = "at"
+match_indent = true
+payload = '"{{lovely:mod_dir}}/Bananatro_icon.png"'
